@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Solid dark background for contrast (matches portfolio background) -->
+  <rect x="0" y="0" width="100" height="100" rx="24" fill="#0a0a0e" />
+  
+  <!-- Left angle bracket < -->
+  <path d="M 28 32 L 12 50 L 28 68" fill="none" stroke="url(#grad)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- Letter H (for Hameed) -->
+  <path d="M 40 28 V 72 M 60 28 V 72 M 40 50 H 60" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- Right angle bracket > -->
+  <path d="M 72 32 L 88 50 L 72 68" fill="none" stroke="url(#grad)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
